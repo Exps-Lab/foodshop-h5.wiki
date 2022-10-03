@@ -17,10 +17,14 @@
 - [X] 登录注册页
 - [ ] 重置密码页（暂时不处理）
 
+2：暂时按功能模块拆分多个spa维护（spa && mpa混合结构）
+* 售前模块
+* 订单模块
+* 个人中心模块
+* 登录模块
 
+3：单独模块功能点:
 
-2：单独模块功能点:
-
-3. 使用到的三方api
+4. 使用到的三方api
 美团定位：https://mars.meituan.com/locate/v3/sdk/loc post接口
 https://h5.waimai.meituan.com/waimai/mindex/home?type=main_page&utm_source=60030&channel=mtib
