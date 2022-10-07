@@ -26,5 +26,6 @@
 3：单独模块功能点:
 
 4. 使用到的三方api
-美团定位：https://mars.meituan.com/locate/v3/sdk/loc post接口
-https://h5.waimai.meituan.com/waimai/mindex/home?type=main_page&utm_source=60030&channel=mtib
+腾讯地图定位：
+* 精准定位：https://lbs.qq.com/webApi/component/componentGuide/componentGeolocation (mac chrome不可用，用ip定位做降级处理)
+* IP模糊定位：https://lbs.qq.com/service/webService/webServiceGuide/webServiceIp
