@@ -25,14 +25,14 @@
 * 个人中心模块
 * 登录模块
 
-3：单独模块点:
+### 三、单独模块点:
 1. less全局控制:
 > [note]建议尽量使用全局的css类，如果没有可以增量添加以便之后使用
   * reset.less        重置元素默认样式
   * common-style.less 全局通用的css类
   * variables.less    全局主题色定义
 
-4. 使用到的三方api
+### 四、使用到的三方api
 腾讯地图定位：
 * 精准定位：https://lbs.qq.com/webApi/component/componentGuide/componentGeolocation (mac chrome不可用，用ip定位做降级处理)
 * IP模糊定位：https://lbs.qq.com/service/webService/webServiceGuide/webServiceIp
