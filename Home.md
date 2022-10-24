@@ -36,3 +36,8 @@
 腾讯地图定位：
 * 精准定位：https://lbs.qq.com/webApi/component/componentGuide/componentGeolocation (mac chrome不可用，用ip定位做降级处理)
 * IP模糊定位：https://lbs.qq.com/service/webService/webServiceGuide/webServiceIp
+
+### 五、全局配置项
+1. loading
+2. 全局css变量
+
