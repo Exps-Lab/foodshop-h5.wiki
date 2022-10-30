@@ -1,6 +1,6 @@
  ## Welcome to the hi-user wiki!
 
-### 一、功能文档: 这是admin各页面的功能说明文档
+### 一、功能文档: 这是各页面的功能说明文档
 > [点击访问功能文档](https://github.com/exp-express/hi-user/wiki/%E7%94%A8%E6%88%B7%E7%AB%AFh5%E7%9A%84%E5%90%84%E9%A1%B5%E9%9D%A2%E9%9C%80%E6%B1%82%E8%BE%93%E5%87%BA)
 
 ### 二、TODOLIST
@@ -8,11 +8,11 @@
 
 1：按页面拆分：
 - `**入口**`
-- [ ] 站点首页
+- [x] 站点首页
 - `**定位相关**`
-- [ ] 个人定位聚合页(选择收获地址页)。包含搜索添加临时收货地址，我的固定收货地址列表，切换城市入口
-- [ ] 城市定位页
-- [ ] <del>输入搜索详细定位页</del> 变成搜索列表弹层
+- [x] 个人定位聚合页(选择收获地址页)。包含搜索添加临时收货地址，我的固定收货地址列表，切换城市入口
+- [x] 城市定位页
+- [] <del>输入搜索详细定位页</del> 变成搜索列表弹层
 - [ ] 搜索附近商家或商品页
 
 - `**登录相关**`
@@ -37,7 +37,5 @@
 * 精准定位：https://lbs.qq.com/webApi/component/componentGuide/componentGeolocation (mac chrome不可用，用ip定位做降级处理)
 * IP模糊定位：https://lbs.qq.com/service/webService/webServiceGuide/webServiceIp
 
-### 五、全局配置项
-1. loading
-2. 全局css变量
+
 
