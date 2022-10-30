@@ -1,0 +1,2 @@
+全局配置项
+1. loading 支持自定义指令v-loading以及函数式组件Loading应用于不同的场景
