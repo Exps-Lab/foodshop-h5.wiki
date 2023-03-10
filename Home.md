@@ -11,12 +11,15 @@
   * 登录模块（login页面）
 
 ### 三、单独处理业务模块点:
-1. less全局控制:
+1. 支付体系处理:
+* 利用虚拟货币贯穿整体的购买流程
+* 具体方案wiki：
+2. less全局控制:
 > [note]建议尽量使用全局的css类，如果没有可以增量添加以便之后使用
 * reset.less        重置元素默认样式
 * common-style.less 全局通用的css类
 * variables.less    全局主题色定义
-2. 自动化代码校验
+3. 自动化代码校验
 * eslint
 * husky
 * lint-staged
