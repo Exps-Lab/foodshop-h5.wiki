@@ -11,9 +11,9 @@
   * 登录模块（login页面）
 
 ### 三、单独处理业务模块点:
-1. 支付体系处理:
+1. 货币系统:
 * 利用虚拟货币贯穿整体的购买流程
-* 具体方案wiki：
+* 具体方案wiki：[货币系统文档](https://github.com/exp-express/hi-user/wiki/%E7%BD%91%E7%AB%99%E8%B4%A7%E5%B8%81%E7%B3%BB%E7%BB%9F---%E9%A4%90%E5%B8%81)
 2. less全局控制:
 > [note]建议尽量使用全局的css类，如果没有可以增量添加以便之后使用
 * reset.less        重置元素默认样式
