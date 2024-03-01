@@ -1,4 +1,4 @@
- ## Welcome to the hi-user wiki!
+ ## Welcome to the FoodShop用户端 wiki!
 
 ### 一、需求文档: 包含所有页面的需求说明文档
 > [点击访问功能文档](https://github.com/exp-express/hi-user/wiki/%E7%94%A8%E6%88%B7%E7%AB%AFh5%E7%9A%84%E5%90%84%E9%A1%B5%E9%9D%A2%E9%9C%80%E6%B1%82%E8%BE%93%E5%87%BA)
